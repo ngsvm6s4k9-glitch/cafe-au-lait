@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#32271f"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="カフェオレ"><meta name="description" content="ドリップバッグで作る極上カフェオレの抽出ガイド">
+<link rel="manifest" href="./manifest.webmanifest"><link rel="icon" href="./icon-192.png"><link rel="apple-touch-icon" href="./icon-180.png"><link rel="stylesheet" href="./style.css">
+<title>MY CAFÉ AU LAIT | Ver.10</title>
+</head>
+<body><main class="shell">
+<header><div class="eyebrow">MY COFFEE RECIPE</div><h1>MY CAFÉ AU LAIT</h1><p>DRIP BAG RECIPE <span>·</span> VER.10</p></header>
+<section class="panel"><div class="section-head"><h2>粉量を選択</h2><span class="subtle">8g – 15g</span></div><div class="weight-grid" id="weights" aria-label="コーヒー粉の量"></div></section>
+<section class="metrics" aria-live="polite"><div class="metric"><span>コーヒー粉</span><strong id="coffee">10<small>g</small></strong></div><div class="metric"><span>総注湯量</span><strong id="water">80<small>ml</small></strong></div><div class="metric"><span>牛乳</span><strong id="milk">60<small>ml</small></strong></div><div class="metric"><span>仕上がり目安</span><strong id="yield">120<small>ml</small></strong></div></section>
+<section class="panel tweak"><div class="section-head"><h2>牛乳を微調整</h2><button class="linkbtn" id="resetMilk">基準に戻す</button></div><div class="adjust"><button id="minus" aria-label="牛乳を5ml減らす">−</button><div><strong id="milkEdit">60 ml</strong><span>5ml刻みで調整</span></div><button id="plus" aria-label="牛乳を5ml増やす">＋</button></div></section>
+<section class="panel"><h2>抽出ガイド</h2><div class="step"><b class="step-n">1</b><div><h3>お湯を準備</h3><div class="step-value">95℃</div><p>ドリップバッグをセットし、スケールを準備</p></div></div>
+<div class="step"><b class="step-n">2</b><div><h3>一投目・蒸らし</h3><div class="step-value"><span id="bloom">20</span> ml <small>／ 40秒</small></div><p>粉全体を均等に湿らせます</p><div class="timer"><div><span>蒸らしタイマー</span><strong id="timer">00:40</strong></div><div class="timer-buttons"><button id="startTimer" class="primary">スタート</button><button id="resetTimer">リセット</button></div></div></div></div>
+<div class="step"><b class="step-n">3</b><div><h3>細い連続注湯</h3><div class="step-value"><span id="from">20</span> → <span id="to">80</span> ml</div><p>最初からの累計量。中央付近に細くゆっくり注ぎ、開始から約2分〜2分30秒を目安に注湯終了。バッグは絞らず外します。</p></div></div>
+<div class="step"><b class="step-n">4</b><div><h3>牛乳を温める</h3><div class="step-value">600W · 約<span id="heat">35</span>秒</div><p>牛乳 <span id="milkStep">60</span>ml。60〜65℃を目標に、混ぜて温度を確認し、必要なら追加加熱します。</p></div></div>
+<div class="step"><b class="step-n">5</b><div><h3>仕上げ</h3><p>抽出したコーヒーに温めた牛乳を注ぎ、軽く混ぜて完成。</p></div></div></section>
+<button class="copy" id="copy">このレシピをコピー</button><p id="notice" class="notice" aria-live="polite"></p>
+<footer>10g・牛乳60mlが味の基準です。その他の粉量は試作配合です。仕上がり量は粉の吸水を2ml/gとして計算した目安。牛乳の加熱秒数はレンジ・容器・初期温度で変化します。<br><span>設定はこの端末のブラウザ内に保存されます。</span></footer>
+</main><script src="./app.js" defer></script></body></html>
